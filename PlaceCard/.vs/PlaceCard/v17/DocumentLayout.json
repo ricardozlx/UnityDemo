@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{088A9D75-D491-D832-A42E-FC4A6FCE7436}|Assembly-CSharp.csproj|e:\\unityproject\\putdemo\\unitydemo\\placecard\\assets\\scripts\\framework\\xluamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{088A9D75-D491-D832-A42E-FC4A6FCE7436}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\framework\\xluamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "XluaManager.cs",
+              "DocumentMoniker": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\Assets\\Scripts\\FrameWork\\XluaManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FrameWork\\XluaManager.cs",
+              "ToolTip": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\Assets\\Scripts\\FrameWork\\XluaManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FrameWork\\XluaManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-03T16:15:20.474Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
