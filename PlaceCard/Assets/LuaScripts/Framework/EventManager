@@ -1,0 +1,80 @@
+--[[
+    created by zlx 2026.08.6
+    事件中心模块，继承自单例
+    提供全局命名事件的注册、派发、移除功能
+    底层基于 Common.Tools.event 的双向链表事件系统
+
+    使用示例：
+        -- 添加监听
+        -- 回调原型: function callback(...) end，参数由 Dispatch 传入
+        local handle = EventManager:GetInstance():AddListener("OnPlayerDead", self.OnPlayerDead, self)
+        -- 派发事件
+        EventManager:GetInstance():Dispatch("OnPlayerDead", playerId, killerId)
+        -- 移除监听
+        EventManager:GetInstance():RemoveListener("OnPlayerDead", handle)
+        -- 清除某个事件的全部监听
+        EventManager:GetInstance():Clear("OnPlayerDead")
+        -- 清除所有事件
+        EventManager:GetInstance():ClearAll()
+]]
+
+local EventManager = BaseClass("EventManager", Singleton)
+
+function EventManager:__init()
+    self.mEvents = {}
+end
+
+function EventManager.__delete(self)
+    self:ClearAll()
+end
+
+-- 回调原型: function callback(...) end
+-- 参数由 Dispatch(eventName, ...) 的变长参数传入
+-- 返回 false 时监听器会被自动移除
+function EventManager:AddListener(eventName, func, obj)
+    if not self.mEvents[eventName] then
+        self.mEvents[eventName] = event(eventName)
+    end
+    local handle = self.mEvents[eventName]:CreateListener(func, obj)
+    self.mEvents[eventName]:AddListener(handle)
+    return handle
+end
+
+function EventManager:RemoveListener(eventName, handle)
+    local evt = self.mEvents[eventName]
+    if evt then
+        evt:RemoveListener(handle)
+    end
+end
+
+function EventManager:Dispatch(eventName, ...)
+    local evt = self.mEvents[eventName]
+    if evt then
+        evt(...)
+    end
+end
+
+function EventManager:GetListenerCount(eventName)
+    local evt = self.mEvents[eventName]
+    if evt then
+        return evt:Count()
+    end
+    return 0
+end
+
+function EventManager:Clear(eventName)
+    local evt = self.mEvents[eventName]
+    if evt then
+        evt:Clear()
+        self.mEvents[eventName] = nil
+    end
+end
+
+function EventManager:ClearAll()
+    for _, evt in pairs(self.mEvents) do
+        evt:Clear()
+    end
+    self.mEvents = {}
+end
+
+return EventManager

@@ -1,0 +1,96 @@
+--[[
+    created by zlx @ 2026.8.6
+    lua OOP
+    smilehao的xlua框架
+--]] 
+
+--保存类类型的虚表
+local _class = {}
+ 
+-- added by wsh @ 2017-12-09
+-- 自定义类型
+ClassType = {
+	class = 1, -- 类
+	instance = 2, -- 实例
+}
+
+---@param classname string 类名
+---@param super table 父类
+---@return table 类
+function BaseClass(classname, super)
+	assert(type(classname) == "string" and #classname > 0)
+	-- 生成一个类类型
+	local cls = {}
+	
+	-- 在创建对象的时候自动调用
+	cls.__init = false
+	cls.__delete = false
+	cls.__cname = classname
+	cls.__ctype = ClassType.class
+	
+	cls.super = super
+	cls.New = function(...)
+		-- 生成一个类对象
+		local obj = {}
+		obj._cls = cls -- 对应的类是哪个
+		obj.__ctype = ClassType.instance
+		
+		-- 在初始化之前注册基类方法
+		setmetatable(obj, { 
+			__index = _class[cls],
+		})
+		-- 调用初始化方法
+		do
+			local create
+			create = function(c, ...)
+				if c.super then -- 先调用父类的构造方法
+					create(c.super, ...)
+				end
+				if c.__init then
+					c.__init(obj, ...)
+				end
+			end
+
+			create(cls, ...)
+		end
+
+		-- 注册一个delete方法
+		obj.Delete = function(self)
+			local now_super = self._cls 
+			while now_super ~= nil do	
+				if now_super.__delete then
+					now_super.__delete(self)
+				end
+				now_super = now_super.super
+			end
+		end
+
+		return obj
+	end
+
+	local vtbl = {}
+	_class[cls] = vtbl
+ 
+	setmetatable(cls, {
+		__newindex = function(t,k,v)
+			vtbl[k] = v
+		end
+		, 
+		--For call parent method
+		__index = vtbl,
+	})
+ 
+	if super then
+		setmetatable(vtbl, {
+			__index = function(t,k)
+				local ret = _class[super][k]
+				--不做缓存能够每次都去父类的虚表里找，这样父类的热更新能被及时感知到
+				--do not do accept, make hot update work right!
+				--vtbl[k] = ret
+				return ret
+			end
+		})
+	end
+ 
+	return cls
+end
