@@ -6,12 +6,12 @@
 local Singleton = BaseClass("Singleton");
 
 local function __init(self)
-	assert(rawget(self._class_type, "Instance") == nil, self._class_type.__cname.." to create singleton twice!")
-	rawset(self._class_type, "Instance", self)
+	assert(rawget(self._cls, "Instance") == nil, self._cls.__cname.." to create singleton twice!")
+	rawset(self._cls, "Instance", self)
 end
 
 local function __delete(self)
-	rawset(self._class_type, "Instance", nil)
+	rawset(self._cls, "Instance", nil)
 end
 
 -- 只是用于启动模块

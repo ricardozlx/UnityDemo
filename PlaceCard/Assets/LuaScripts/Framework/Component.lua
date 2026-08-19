@@ -42,3 +42,5 @@ end
 function Component:OnDestroy()
     
 end
+
+return Component

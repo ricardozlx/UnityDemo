@@ -3,11 +3,23 @@
   "WorkspaceRootPath": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{088A9D75-D491-D832-A42E-FC4A6FCE7436}|Assembly-CSharp.csproj|e:\\unityproject\\putdemo\\unitydemo\\placecard\\assets\\scripts\\framework\\luacomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{088A9D75-D491-D832-A42E-FC4A6FCE7436}|Assembly-CSharp.csproj|E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\assets\\scripts\\framework\\ui\\gotable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{088A9D75-D491-D832-A42E-FC4A6FCE7436}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\framework\\ui\\gotable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D11D0DF3-7955-BED5-D55D-33D236A4BA02}|Assembly-CSharp-Editor.csproj|e:\\unityproject\\putdemo\\unitydemo\\placecard\\assets\\editor\\ui\\gotableluagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D11D0DF3-7955-BED5-D55D-33D236A4BA02}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\ui\\gotableluagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D11D0DF3-7955-BED5-D55D-33D236A4BA02}|Assembly-CSharp-Editor.csproj|E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\assets\\editor\\ui\\gotableeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D11D0DF3-7955-BED5-D55D-33D236A4BA02}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\ui\\gotableeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{088A9D75-D491-D832-A42E-FC4A6FCE7436}|Assembly-CSharp.csproj|E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\assets\\scripts\\framework\\luacomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{088A9D75-D491-D832-A42E-FC4A6FCE7436}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\framework\\luacomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{088A9D75-D491-D832-A42E-FC4A6FCE7436}|Assembly-CSharp.csproj|e:\\unityproject\\putdemo\\unitydemo\\placecard\\assets\\scripts\\framework\\xluamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{088A9D75-D491-D832-A42E-FC4A6FCE7436}|Assembly-CSharp.csproj|E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\assets\\scripts\\framework\\xluamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{088A9D75-D491-D832-A42E-FC4A6FCE7436}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\framework\\xluamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -22,11 +34,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "ABMgr.cs",
               "DocumentMoniker": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\Assets\\Scripts\\FrameWork\\ABMgr.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\FrameWork\\ABMgr.cs",
@@ -39,7 +51,46 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GoTableLuaGenerator.cs",
+              "DocumentMoniker": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\Assets\\Editor\\UI\\GoTableLuaGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\Editor\\UI\\GoTableLuaGenerator.cs",
+              "ToolTip": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\Assets\\Editor\\UI\\GoTableLuaGenerator.cs",
+              "RelativeToolTip": "Assets\\Editor\\UI\\GoTableLuaGenerator.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T08:17:19.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GoTableEditor.cs",
+              "DocumentMoniker": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\Assets\\Editor\\UI\\GoTableEditor.cs",
+              "RelativeDocumentMoniker": "Assets\\Editor\\UI\\GoTableEditor.cs",
+              "ToolTip": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\Assets\\Editor\\UI\\GoTableEditor.cs",
+              "RelativeToolTip": "Assets\\Editor\\UI\\GoTableEditor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T08:05:02.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "GoTable.cs",
+              "DocumentMoniker": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\Assets\\Scripts\\FrameWork\\UI\\GoTable.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FrameWork\\UI\\GoTable.cs",
+              "ToolTip": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\Assets\\Scripts\\FrameWork\\UI\\GoTable.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FrameWork\\UI\\GoTable.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T12:17:05.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "LuaComponent.cs",
               "DocumentMoniker": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\Assets\\Scripts\\FrameWork\\LuaComponent.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\FrameWork\\LuaComponent.cs",
@@ -47,12 +98,11 @@
               "RelativeToolTip": "Assets\\Scripts\\FrameWork\\LuaComponent.cs",
               "ViewState": "AgIAADkAAAAAAAAAAAAYwFQAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-08T03:40:50.137Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-08T03:40:50.137Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "XluaManager.cs",
               "DocumentMoniker": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\Assets\\Scripts\\FrameWork\\XluaManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\FrameWork\\XluaManager.cs",
@@ -60,8 +110,7 @@
               "RelativeToolTip": "Assets\\Scripts\\FrameWork\\XluaManager.cs",
               "ViewState": "AgIAADoAAAAAAAAAAAAkwGEAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-03T16:15:20.474Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-03T16:15:20.474Z"
             }
           ]
         }

@@ -23,16 +23,21 @@ function BaseClass(classname, super)
 	local cls = {}
 	
 	-- 在创建对象的时候自动调用
+	---构造函数
 	cls.__init = false
+	---析构函数
 	cls.__delete = false
+	---类名
 	cls.__cname = classname
+	---类 or 实例
 	cls.__ctype = ClassType.class
-	
+	---父类
 	cls.super = super
 	cls.New = function(...)
 		-- 生成一个类对象
 		local obj = {}
-		obj._cls = cls -- 对应的类是哪个
+		---对应的类
+		obj._cls = cls
 		obj.__ctype = ClassType.instance
 		
 		-- 在初始化之前注册基类方法
