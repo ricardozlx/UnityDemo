@@ -37,9 +37,10 @@ public static class GoTableLuaGenerator
 
         foreach (var item in goTable.Items)
         {
-            string typeName = item.component != null ? item.component.GetType().FullName : "Component";
+            // 字段名与运行时 GetAutoTable 的 key 构造（typeAlias_fieldName）保持一致
+            string typeName = item.component.GetType().FullName;
             sb.AppendLine($"---@type {typeName}");
-            sb.AppendLine($"{tableName}.{item.fieldName} = nil");
+            sb.AppendLine($"{tableName}.{item.typeAlias}_{item.fieldName} = nil");
             sb.AppendLine();
         }
 

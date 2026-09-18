@@ -29,3 +29,6 @@ Object		= require "Common.Tools.UnityEngine.Object"
 list		= require "Common.Tools.list"
 
 require "Common.Tools.event"
+
+-- go table（斜杠形式：CustomLoader 按 '/' 取最后一段 "GoTable"；Global 链接通后可移过去）
+require "UI/GoTable/GoTable"

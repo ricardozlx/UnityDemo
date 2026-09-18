@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{088A9D75-D491-D832-A42E-FC4A6FCE7436}|Assembly-CSharp.csproj|E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\assets\\scripts\\framework\\ui\\gotable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{088A9D75-D491-D832-A42E-FC4A6FCE7436}|Assembly-CSharp.csproj|e:\\unityproject\\putdemo\\unitydemo\\placecard\\assets\\scripts\\framework\\ui\\gotable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{088A9D75-D491-D832-A42E-FC4A6FCE7436}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\framework\\ui\\gotable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D11D0DF3-7955-BED5-D55D-33D236A4BA02}|Assembly-CSharp-Editor.csproj|e:\\unityproject\\putdemo\\unitydemo\\placecard\\assets\\editor\\ui\\gotableluagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D11D0DF3-7955-BED5-D55D-33D236A4BA02}|Assembly-CSharp-Editor.csproj|E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\assets\\editor\\ui\\gotableluagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D11D0DF3-7955-BED5-D55D-33D236A4BA02}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\editor\\ui\\gotableluagenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -59,8 +59,7 @@
               "RelativeToolTip": "Assets\\Editor\\UI\\GoTableLuaGenerator.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAAwB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-19T08:17:19.9Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-19T08:17:19.9Z"
             },
             {
               "$type": "Document",
@@ -72,8 +71,7 @@
               "RelativeToolTip": "Assets\\Editor\\UI\\GoTableEditor.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAQwBIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-19T08:05:02.487Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-19T08:05:02.487Z"
             },
             {
               "$type": "Document",
@@ -83,7 +81,7 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\FrameWork\\UI\\GoTable.cs",
               "ToolTip": "E:\\UnityProject\\PutDemo\\UnityDemo\\PlaceCard\\Assets\\Scripts\\FrameWork\\UI\\GoTable.cs",
               "RelativeToolTip": "Assets\\Scripts\\FrameWork\\UI\\GoTable.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-18T12:17:05.076Z",
               "EditorCaption": ""

@@ -9,7 +9,9 @@ local function GetChild(trans, index)
 	return trans:GetChild(index)
 end
 
--- 注意：根节点不能是隐藏状态，否则路径将找不到
+--- 注意：根节点不能是隐藏状态，否则路径将找不到
+--- 对trans开始的相对路径为path节点进行查找, 如果有节点但没组件会获取子节点的
+--- @return table 要找的组件
 local function FindComponent(trans, ctype, path)
 	assert(trans ~= nil)
 	assert(ctype ~= nil)
