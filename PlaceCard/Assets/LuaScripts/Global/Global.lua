@@ -42,6 +42,9 @@ UIBaseComponent = require "Framework.UI.Base.UIBaseComponent"
 UIBaseContainer = require "Framework.UI.Base.UIBaseContainer"
 UIBaseView = require "Framework.UI.Base.UIBaseView"
 
+-- ui gotable（定义全局 GetGoTable）
+require "Framework.UI.GoTable.GoTable"
+
 -- ui component
 UILayer = require "Framework.UI.Component.UILayer"
 UICanvas = require "Framework.UI.Component.UICanvas"
